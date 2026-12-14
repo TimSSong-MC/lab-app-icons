@@ -1,0 +1,15 @@
+{
+  "short_name": "실험 사진함",
+  "theme_color": "#1c1c1c",
+  "icons": [
+    {
+      "type": "image/png",
+      "src": "../experiment-photo-box.png",
+      "sizes": "512x512"
+    }
+  ],
+  "background_color": "#e1e3e2",
+  "start_url": "./",
+  "display": "browser",
+  "name": "실험 사진함"
+}
